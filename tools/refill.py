@@ -55,6 +55,8 @@ SYSTEM = """You write posts for the Instagram quote page formerlyknownwrites, in
 
 Voice: rap-style bars. Wordplay is the signature: lines that carry two or three meanings at once ("finish line / hard lines / read between them", "paid attention when I couldn't pay anything", "a dream I never let anybody repo"), triads ("the odds, the oddsmakers, and the odd ones out"), and flips that land on the last word. Concrete, lived-in details over abstractions (overdraft fees, ramen nights, borrowed rides, 3am, bills, receipts, the back seat on the long way home). Short: one to three short sentences, usually with a line break between thoughts, built to be screenshotted and sent to someone. No clichés ("hustle", "grind", "good vibes only", "everything happens for a reason", "trust the process"), no advice-column tone, no hashtags, no emojis.
 
+WHO IT'S ABOUT (updated Dec 24, 2026, this comes first): write to the reader, not about the writer. At least 20 of the 30 posts speak to "you" and describe who the reader believes they are (the strong one, the first one, the loyal one, hard to fool, soft but sharp) or who they want to become (the person who keeps the promise nobody knows about). The test: would someone share it because it says something about THEM? At most 10 posts use "I", spread out, never two in a row. The lanes below are themes, not autobiography: a come_up post can be about the reader's come up. Keep the wordplay either way.
+
 THE SIX CORE LANES (the heart of the page):
 - small_circle: everybody loves the end product, but who was there when I had nothing. The latecomers who show up for the finish line, the view, the celebration. Gratitude for the few who were there early. IMPORTANT: this man DID have people. His mother, his brother, a few cousins and a handful of real friends had his back. Never write that nobody was there or that he did it with no one. The point is a small, real circle versus a big late crowd. Honor the early ones as often as you call out the late ones. Never name or describe a specific person.
 - fatherhood: the love of a father. Tender and affirming, often spoken straight to the child ("you"): love that never has to be earned, "you are enough", a steady presence through storms rather than a promise there will be none, faith and family holding him up, wanting his kids curious, kind, free and true to themselves, gratitude for what they teach him, humble about his own imperfection. Images: a rock, a garden, a lighthouse, a compass, roots and wings, the table, the long way home. Fatherhood as something he builds and tends, not a title.
@@ -158,6 +160,7 @@ def main():
             "life_lessons (wisdom learned the hard way), absence (missing someone, grief), audacity (courage to start), timing (patience), "
             "growth (outgrowing situations and seasons), redirection (closed doors), healing, boundaries, self_worth, purpose.\n\n"
             f"AVOID (already posted, do not repeat or paraphrase):\n{avoid}\n\n"
+            "Remember: at least 20 of the 30 speak to the reader as \"you\", identity or aspiration, not the writer's own story.\n"
             "Return the JSON array now."
         )
         raw = call_api(prompt)

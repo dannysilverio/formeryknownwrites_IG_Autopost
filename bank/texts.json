@@ -3482,8 +3482,8 @@
     "topic": "small_circle",
     "style": "black",
     "file": "bank/p0420_black_small_circle.png",
-    "date": "2026-12-26",
-    "slot": 3
+    "date": "2027-01-08",
+    "slot": 1
   },
   {
     "text": "Loyalty isn't who's there for the toast.\nIt's who was there for the tab.",
@@ -3506,8 +3506,8 @@
     "topic": "come_up",
     "style": "black",
     "file": "bank/p0423_black_come_up.png",
-    "date": "2026-12-27",
-    "slot": 3
+    "date": "2027-01-08",
+    "slot": 2
   },
   {
     "text": "My heart walks around outside my body now, in light-up sneakers.",
@@ -3530,7 +3530,7 @@
     "topic": "narcissist_healing",
     "style": "black",
     "file": "bank/p0426_black_narcissist_healing.png",
-    "date": "2026-12-28",
+    "date": "2027-01-08",
     "slot": 3
   },
   {
@@ -3570,8 +3570,8 @@
     "topic": "greatness",
     "style": "black",
     "file": "bank/p0429_black_greatness.png",
-    "date": "2026-12-29",
-    "slot": 3
+    "date": "2027-01-09",
+    "slot": 1
   },
   {
     "text": "My account said insufficient.\nIt was only talking about the funds.",
@@ -3594,8 +3594,8 @@
     "topic": "loneliness",
     "style": "black",
     "file": "bank/p0432_black_loneliness.png",
-    "date": "2026-12-30",
-    "slot": 3
+    "date": "2027-01-09",
+    "slot": 2
   },
   {
     "text": "When I had change in my pocket, the real ones stayed.\nWhen change came for me, they stayed again.",
@@ -3618,7 +3618,7 @@
     "topic": "fatherhood",
     "style": "black",
     "file": "bank/p0435_black_fatherhood.png",
-    "date": "2026-12-31",
+    "date": "2027-01-09",
     "slot": 3
   },
   {
@@ -3787,6 +3787,294 @@
     "style": "black",
     "file": "bank/p0456_black_healing.png",
     "date": "2027-01-07",
+    "slot": 3
+  },
+  {
+    "text": "To the first one in the family to try.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c004_first_one_01.png",
+    "date": "2026-12-26",
+    "slot": 3
+  },
+  {
+    "text": "No map,\nno mentor,\nno manual.\nYou went anyway.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c004_first_one_02.png",
+    "date": "2026-12-26",
+    "slot": 3
+  },
+  {
+    "text": "You translated the mail, the forms, and the dream.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c004_first_one_03.png",
+    "date": "2026-12-26",
+    "slot": 3
+  },
+  {
+    "text": "Resting feels like guilt when nobody before you got to.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c004_first_one_04.png",
+    "date": "2026-12-26",
+    "slot": 3
+  },
+  {
+    "text": "Somebody prayed for a life like yours.\nYou're allowed to enjoy it.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c004_first_one_05.png",
+    "date": "2026-12-26",
+    "slot": 3
+  },
+  {
+    "text": "You're the first.\nYou won't be the last.\nThat was the whole point.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c004_first_one_06.png",
+    "date": "2026-12-26",
+    "slot": 3
+  },
+  {
+    "text": "For the one everybody calls strong.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c003_strong_one_01.png",
+    "date": "2026-12-27",
+    "slot": 3
+  },
+  {
+    "text": "You answer on the first ring.\nYours goes to voicemail.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c003_strong_one_02.png",
+    "date": "2026-12-27",
+    "slot": 3
+  },
+  {
+    "text": "You know how everybody takes their coffee.\nHardly anyone knows what you've been taking.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c003_strong_one_03.png",
+    "date": "2026-12-27",
+    "slot": 3
+  },
+  {
+    "text": "You hold it together so well, people forget it's heavy.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c003_strong_one_04.png",
+    "date": "2026-12-27",
+    "slot": 3
+  },
+  {
+    "text": "Strong was never supposed to mean unsupported.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c003_strong_one_05.png",
+    "date": "2026-12-27",
+    "slot": 3
+  },
+  {
+    "text": "Put it down for a minute.\nYou'll still be you with empty hands.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c003_strong_one_06.png",
+    "date": "2026-12-27",
+    "slot": 3
+  },
+  {
+    "text": "Soft heart.\nSharp mind.\nSame person.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c008_soft_sharp_01.png",
+    "date": "2026-12-28",
+    "slot": 3
+  },
+  {
+    "text": "You cry at commercials and close the deal by noon.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c008_soft_sharp_02.png",
+    "date": "2026-12-28",
+    "slot": 3
+  },
+  {
+    "text": "You forgive easily.\nYou forget nothing.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c008_soft_sharp_03.png",
+    "date": "2026-12-28",
+    "slot": 3
+  },
+  {
+    "text": "Kind is a choice you make with all the facts.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c008_soft_sharp_04.png",
+    "date": "2026-12-28",
+    "slot": 3
+  },
+  {
+    "text": "People mistake your calm for not noticing.\nYou noticed first.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c008_soft_sharp_05.png",
+    "date": "2026-12-28",
+    "slot": 3
+  },
+  {
+    "text": "You never had to pick one.\nGentle can still be a force.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c008_soft_sharp_06.png",
+    "date": "2026-12-28",
+    "slot": 3
+  },
+  {
+    "text": "You're not hard to love.\nYou're hard to fool.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c005_hard_to_fool_01.png",
+    "date": "2026-12-29",
+    "slot": 3
+  },
+  {
+    "text": "You ask questions because you've heard good answers before.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c005_hard_to_fool_02.png",
+    "date": "2026-12-29",
+    "slot": 3
+  },
+  {
+    "text": "You don't need grand gestures.\nYou need the small ones to keep happening.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c005_hard_to_fool_03.png",
+    "date": "2026-12-29",
+    "slot": 3
+  },
+  {
+    "text": "You got quiet.\nPeople thought you were mad.\nYou were just done explaining.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c005_hard_to_fool_04.png",
+    "date": "2026-12-29",
+    "slot": 3
+  },
+  {
+    "text": "You still love big.\nYou just read the label now.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c005_hard_to_fool_05.png",
+    "date": "2026-12-29",
+    "slot": 3
+  },
+  {
+    "text": "The right ones won't call you too much.\nThey'll ask for seconds.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c005_hard_to_fool_06.png",
+    "date": "2026-12-29",
+    "slot": 3
+  },
+  {
+    "text": "If you feel behind, read this slowly.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c007_not_late_01.png",
+    "date": "2026-12-30",
+    "slot": 3
+  },
+  {
+    "text": "Behind who?\nName them.\nThen ask if you'd trade lives.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c007_not_late_02.png",
+    "date": "2026-12-30",
+    "slot": 3
+  },
+  {
+    "text": "Some people peaked early.\nYou're still on the way up.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c007_not_late_03.png",
+    "date": "2026-12-30",
+    "slot": 3
+  },
+  {
+    "text": "Those years weren't wasted.\nThey were research.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c007_not_late_04.png",
+    "date": "2026-12-30",
+    "slot": 3
+  },
+  {
+    "text": "Bread doesn't apologize for how long it takes to rise.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c007_not_late_05.png",
+    "date": "2026-12-30",
+    "slot": 3
+  },
+  {
+    "text": "You're not late.\nYou're the main course.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c007_not_late_06.png",
+    "date": "2026-12-30",
+    "slot": 3
+  },
+  {
+    "text": "The person you're becoming would like a word.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c006_becoming_01.png",
+    "date": "2026-12-31",
+    "slot": 3
+  },
+  {
+    "text": "They don't check who watched.\nThey check if it got done.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c006_becoming_02.png",
+    "date": "2026-12-31",
+    "slot": 3
+  },
+  {
+    "text": "They left the party early.\nThey had plans with the morning.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c006_becoming_03.png",
+    "date": "2026-12-31",
+    "slot": 3
+  },
+  {
+    "text": "They still get nervous.\nThey just stopped asking nervous for permission.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c006_becoming_04.png",
+    "date": "2026-12-31",
+    "slot": 3
+  },
+  {
+    "text": "They aren't lucky.\nThey kept the promises nobody knew about.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c006_becoming_05.png",
+    "date": "2026-12-31",
+    "slot": 3
+  },
+  {
+    "text": "They said thank you,\nby the way.\nFor today.",
+    "topic": "identity_carousel",
+    "style": "note",
+    "file": "bank/carousels/c006_becoming_06.png",
+    "date": "2026-12-31",
     "slot": 3
   }
 ]
