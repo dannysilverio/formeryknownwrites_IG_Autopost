@@ -3690,8 +3690,8 @@
     "topic": "narcissist_healing",
     "style": "black",
     "file": "bank/p0444_black_narcissist_healing.png",
-    "date": "2027-01-03",
-    "slot": 3
+    "date": "2027-01-10",
+    "slot": 1
   },
   {
     "text": "Rent was due.\nSo was I.",
@@ -3714,8 +3714,8 @@
     "topic": "redirection",
     "style": "black",
     "file": "bank/p0447_black_redirection.png",
-    "date": "2027-01-04",
-    "slot": 3
+    "date": "2027-01-10",
+    "slot": 2
   },
   {
     "text": "They split the last plate with me and called it full.\nThat's the math I still live by.",
@@ -3738,7 +3738,7 @@
     "topic": "greatness",
     "style": "black",
     "file": "bank/p0450_black_greatness.png",
-    "date": "2027-01-05",
+    "date": "2027-01-10",
     "slot": 3
   },
   {
@@ -3762,8 +3762,8 @@
     "topic": "come_up",
     "style": "black",
     "file": "bank/p0453_black_come_up.png",
-    "date": "2027-01-06",
-    "slot": 3
+    "date": "2027-01-11",
+    "slot": 1
   },
   {
     "text": "The wait had weight.\nI got strong carrying it.",
@@ -3786,15 +3786,15 @@
     "topic": "healing",
     "style": "black",
     "file": "bank/p0456_black_healing.png",
-    "date": "2027-01-07",
-    "slot": 3
+    "date": "2027-01-11",
+    "slot": 2
   },
   {
     "text": "To the first one in the family to try.",
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c004_first_one_01.png",
-    "date": "2026-12-26",
+    "date": "2027-01-04",
     "slot": 3
   },
   {
@@ -3802,7 +3802,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c004_first_one_02.png",
-    "date": "2026-12-26",
+    "date": "2027-01-04",
     "slot": 3
   },
   {
@@ -3810,7 +3810,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c004_first_one_03.png",
-    "date": "2026-12-26",
+    "date": "2027-01-04",
     "slot": 3
   },
   {
@@ -3818,7 +3818,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c004_first_one_04.png",
-    "date": "2026-12-26",
+    "date": "2027-01-04",
     "slot": 3
   },
   {
@@ -3826,7 +3826,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c004_first_one_05.png",
-    "date": "2026-12-26",
+    "date": "2027-01-04",
     "slot": 3
   },
   {
@@ -3834,7 +3834,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c004_first_one_06.png",
-    "date": "2026-12-26",
+    "date": "2027-01-04",
     "slot": 3
   },
   {
@@ -3842,7 +3842,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c003_strong_one_01.png",
-    "date": "2026-12-27",
+    "date": "2027-01-05",
     "slot": 3
   },
   {
@@ -3850,7 +3850,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c003_strong_one_02.png",
-    "date": "2026-12-27",
+    "date": "2027-01-05",
     "slot": 3
   },
   {
@@ -3858,7 +3858,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c003_strong_one_03.png",
-    "date": "2026-12-27",
+    "date": "2027-01-05",
     "slot": 3
   },
   {
@@ -3866,7 +3866,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c003_strong_one_04.png",
-    "date": "2026-12-27",
+    "date": "2027-01-05",
     "slot": 3
   },
   {
@@ -3874,7 +3874,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c003_strong_one_05.png",
-    "date": "2026-12-27",
+    "date": "2027-01-05",
     "slot": 3
   },
   {
@@ -3882,7 +3882,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c003_strong_one_06.png",
-    "date": "2026-12-27",
+    "date": "2027-01-05",
     "slot": 3
   },
   {
@@ -3890,7 +3890,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c008_soft_sharp_01.png",
-    "date": "2026-12-28",
+    "date": "2027-01-07",
     "slot": 3
   },
   {
@@ -3898,7 +3898,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c008_soft_sharp_02.png",
-    "date": "2026-12-28",
+    "date": "2027-01-07",
     "slot": 3
   },
   {
@@ -3906,7 +3906,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c008_soft_sharp_03.png",
-    "date": "2026-12-28",
+    "date": "2027-01-07",
     "slot": 3
   },
   {
@@ -3914,7 +3914,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c008_soft_sharp_04.png",
-    "date": "2026-12-28",
+    "date": "2027-01-07",
     "slot": 3
   },
   {
@@ -3922,7 +3922,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c008_soft_sharp_05.png",
-    "date": "2026-12-28",
+    "date": "2027-01-07",
     "slot": 3
   },
   {
@@ -3930,7 +3930,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c008_soft_sharp_06.png",
-    "date": "2026-12-28",
+    "date": "2027-01-07",
     "slot": 3
   },
   {
@@ -3938,7 +3938,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c005_hard_to_fool_01.png",
-    "date": "2026-12-29",
+    "date": "2027-01-06",
     "slot": 3
   },
   {
@@ -3946,7 +3946,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c005_hard_to_fool_02.png",
-    "date": "2026-12-29",
+    "date": "2027-01-06",
     "slot": 3
   },
   {
@@ -3954,7 +3954,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c005_hard_to_fool_03.png",
-    "date": "2026-12-29",
+    "date": "2027-01-06",
     "slot": 3
   },
   {
@@ -3962,7 +3962,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c005_hard_to_fool_04.png",
-    "date": "2026-12-29",
+    "date": "2027-01-06",
     "slot": 3
   },
   {
@@ -3970,7 +3970,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c005_hard_to_fool_05.png",
-    "date": "2026-12-29",
+    "date": "2027-01-06",
     "slot": 3
   },
   {
@@ -3978,7 +3978,7 @@
     "topic": "identity_carousel",
     "style": "black",
     "file": "bank/carousels/c005_hard_to_fool_06.png",
-    "date": "2026-12-29",
+    "date": "2027-01-06",
     "slot": 3
   },
   {
@@ -4034,7 +4034,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c006_becoming_01.png",
-    "date": "2026-12-31",
+    "date": "2027-01-03",
     "slot": 3
   },
   {
@@ -4042,7 +4042,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c006_becoming_02.png",
-    "date": "2026-12-31",
+    "date": "2027-01-03",
     "slot": 3
   },
   {
@@ -4050,7 +4050,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c006_becoming_03.png",
-    "date": "2026-12-31",
+    "date": "2027-01-03",
     "slot": 3
   },
   {
@@ -4058,7 +4058,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c006_becoming_04.png",
-    "date": "2026-12-31",
+    "date": "2027-01-03",
     "slot": 3
   },
   {
@@ -4066,7 +4066,7 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c006_becoming_05.png",
-    "date": "2026-12-31",
+    "date": "2027-01-03",
     "slot": 3
   },
   {
@@ -4074,7 +4074,63 @@
     "topic": "identity_carousel",
     "style": "note",
     "file": "bank/carousels/c006_becoming_06.png",
-    "date": "2026-12-31",
+    "date": "2027-01-03",
     "slot": 3
+  },
+  {
+    "text": "Read between the lines.\nThe space is trying to tell you something.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_01.png",
+    "date": "2027-01-02",
+    "slot": "extra"
+  },
+  {
+    "text": "You asked for a sign.\nIt came back unsigned.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_02.png",
+    "date": "2027-01-02",
+    "slot": "extra"
+  },
+  {
+    "text": "Press too hard on a match\nand it snaps before it lights.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_03.png",
+    "date": "2027-01-02",
+    "slot": "extra"
+  },
+  {
+    "text": "If the shoe doesn't fit,\nlisten to your sole.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_04.png",
+    "date": "2027-01-02",
+    "slot": "extra"
+  },
+  {
+    "text": "Wrong door.\nForce it and you'll break the key that opens yours.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_05.png",
+    "date": "2027-01-02",
+    "slot": "extra"
+  },
+  {
+    "text": "It didn't work out.\nYou will.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_06.png",
+    "date": "2027-01-02",
+    "slot": "extra"
+  },
+  {
+    "text": "You read the lines.\nNow go back and read between them.",
+    "topic": "identity_carousel",
+    "style": "black",
+    "file": "bank/carousels/c009_between_the_lines_07.png",
+    "date": "2027-01-02",
+    "slot": "extra"
   }
 ]
